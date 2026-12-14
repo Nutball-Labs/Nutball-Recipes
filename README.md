@@ -24,9 +24,17 @@ Curated by the Nutball household.
 
 ---
 
+## Mixers & Bases
+
+| Recipe | Status |
+|---|---|
+| [Hot & Spicy Vegetable Juice (Low Sodium)](mixers/hot-and-spicy-vegetable-juice.md) | In Testing |
+
+---
+
 ## Contributing
 
 These are personal recipes shared for friends and family. If you try something and
 have a suggestion, feel free to open an issue.
 
-<!-- SN: 00002 -->
+<!-- SN: 00004 -->
